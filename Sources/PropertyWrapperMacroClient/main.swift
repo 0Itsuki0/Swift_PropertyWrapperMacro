@@ -83,7 +83,6 @@ class MostlyUpperCasedClass {
     @PropertyWrapperIgnored(["UpperCase"])
     var text2: String = "hey"
         
-    
     static var staticText: String = "hey"
 
     @PropertyWrapperIgnored(["UpperCase", "SpaceBetween"])
